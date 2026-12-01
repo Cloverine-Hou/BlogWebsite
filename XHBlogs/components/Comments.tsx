@@ -44,6 +44,12 @@ export default function Comments() {
 
   }, [pathname]);
 
+  // 🚫 未配置 Gitalk（repo/clientID 为空）时整块不渲染：
+  //    迁移决策是「评论系统无需搬运，链接只保留文本」，配置为空时不能留一个坏掉的评论区
+  if (!siteConfig.gitalkConfig.repo || !siteConfig.gitalkConfig.clientID) {
+    return null;
+  }
+
   return (
     <div className="w-full mt-16 relative">
       {/* 🌟 视觉特效：底部环境光晕（保留氛围感） */}

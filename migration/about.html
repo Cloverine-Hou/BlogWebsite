@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2" />
+
+<script>
+  window.i18nResources = {
+    "jsModule.colorSchemeSwitcher.dark": `暗色`,
+    "jsModule.colorSchemeSwitcher.light": `亮色`,
+    "jsModule.colorSchemeSwitcher.auto": `跟随系统`,
+    "jsModule.share.qzone": `QQ 空间`,
+    "jsModule.share.weibo": `微博`,
+    "jsModule.share.douban": `豆瓣`,
+    "jsModule.share.wechat": `微信`,
+    "jsModule.share.native": `系统分享`,
+    "jsModule.share.windowTitle": `分享`,
+    "jsModule.upvote.networkError": `网络请求失败，请稍后再试`,
+  };
+  var colorScheme = "system";
+  var enableChangeColorScheme = true;
+</script>
+<noscript>
+  <style>
+    body {
+      display: block !important;
+    }
+  </style>
+</noscript>
+
+
+    
+    <title>关于 - ImNuanMou&#39;s Blog</title>
+  
+    <script type="module" crossorigin src="/themes/theme-earth/assets/page--uvAqMxB.js"></script>
+    <link rel="modulepreload" crossorigin href="/themes/theme-earth/assets/vendor~archives~author~categories~category~doc-catalog~doc~docs~index~links~moment~moments~~ky3hjxy1-O291mca5.js">
+    <link rel="modulepreload" crossorigin href="/themes/theme-earth/assets/main-CLmdnUTa.js">
+    <link rel="stylesheet" crossorigin href="/themes/theme-earth/assets/vendor~archives~author~categories~category~doc-catalog~doc~docs~index~links~moment~moments~~ky3hjxy1-Wb1VPa9d.css">
+    <link rel="stylesheet" crossorigin href="/themes/theme-earth/assets/main-BaWd_1hx.css">
+    <link rel="stylesheet" crossorigin href="/themes/theme-earth/assets/markdown-body-BoBcq-aF.css">
+  <meta content="Halo 2.27.3" name="generator"/><meta name="description" content="这是一个自定义页面，你可以在后台的 页面 -&gt; 自定义页面 找到它，你可以用于新建关于页面、联系我们页面等等。"/><!-- plugin-comment-widget start -->
+<link rel="modulepreload" href="/plugins/PluginCommentWidget/assets/static/comment-widget.js?version=3.3.2">
+<link rel="stylesheet" href="/plugins/PluginCommentWidget/assets/static/index.css?version=3.3.2" />
+<!-- plugin-comment-widget end -->
+<!-- plugin-editor-hyperlink-card start -->
+<script src="/plugins/editor-hyperlink-card/assets/static/index.iife.js?version=1.9.2"></script>
+<link rel="stylesheet" href="/plugins/editor-hyperlink-card/assets/static/index.css?version=1.9.2" />
+<!-- plugin-editor-hyperlink-card end -->
+<!-- plugin-shiki start -->
+<script type="module" src="/plugins/shiki/assets/static/shiki-code.js?version=1.5.1"></script>
+<!-- plugin-shiki end -->
+<!-- PluginSearchWidget start -->
+<script src="/plugins/PluginSearchWidget/assets/static/search-widget.iife.js?version=1.7.1" defer></script>
+<link rel="stylesheet" href="/plugins/PluginSearchWidget/assets/static/style.css?version=1.7.1" />
+<!-- PluginSearchWidget end -->
+<script async defer src="/halo-tracker.js" data-group="content.halo.run" data-plural="singlepages" data-name="373a5f79-f44f-441a-9df1-85a4f553ece8"></script>
+</head>
+  <body class="hidden bg-slate-50 dark:bg-slate-900">
+    <header
+  id="header-menu"
+  class="sticky top-0 z-10 flex h-16 bg-white py-3 shadow-sm transition-all dark:bg-gray-800"
+  x-data="{ open : false }"
+>
+  <div class="mx-auto flex h-full w-full max-w-7xl justify-between px-4 lg:px-6">
+    <div class="flex h-full items-center gap-6">
+      <div class="mr-2 h-full">
+        <a href="/" class="inline-flex h-full items-center">
+          
+          <span
+            id="site-title"
+            class="text-lg font-medium text-gray-900 dark:text-slate-100"
+          >ImNuanMou&#39;s Blog</span>
+        </a>
+      </div>
+      <ul class="hidden items-center gap-8 sm:flex">
+        <li
+          class="relative cursor-pointer text-sm font-medium transition-all"
+          x-data="dropdown"
+          @mouseenter="open()"
+          @mouseleave="close()"
+        >
+          <a
+            class="text-gray-600 hover:text-blue-600 dark:text-slate-50 dark:hover:text-gray-300"
+            href="/"
+          >首页</a>
+          
+        </li>
+        <li
+          class="relative cursor-pointer text-sm font-medium transition-all"
+          x-data="dropdown"
+          @mouseenter="open()"
+          @mouseleave="close()"
+        >
+          <a
+            class="text-gray-600 hover:text-blue-600 dark:text-slate-50 dark:hover:text-gray-300"
+            href="/archives"
+          >文章</a>
+          
+        </li>
+        <li
+          class="relative cursor-pointer text-sm font-medium transition-all"
+          x-data="dropdown"
+          @mouseenter="open()"
+          @mouseleave="close()"
+        >
+          <a
+            class="text-gray-600 hover:text-blue-600 dark:text-slate-50 dark:hover:text-gray-300"
+            href="/"
+          ></a>
+          
+        </li>
+        <li
+          class="relative cursor-pointer text-sm font-medium transition-all"
+          x-data="dropdown"
+          @mouseenter="open()"
+          @mouseleave="close()"
+        >
+          <a
+            class="text-gray-600 hover:text-blue-600 dark:text-slate-50 dark:hover:text-gray-300"
+            href="/about"
+          >关于</a>
+          
+        </li>
+      </ul>
+    </div>
+    <div class="flex items-center">
+      <ul x-data="colorSchemeSwitcher" class="flex items-center gap-4">
+        <li class="sm:hidden" x-on:click="open = true">
+          <div class="i-tabler-menu-2 text-lg text-gray-600 hover:text-blue-600 dark:text-slate-100"></div>
+        </li>
+        <li
+          x-data="dropdown"
+          class="relative cursor-pointer transition-all"
+          @mouseenter="open()"
+          @mouseleave="close()"
+        >
+          <div
+            class="cursor-pointer text-lg text-gray-600 transition-all hover:text-blue-600 dark:text-slate-100"
+            :class="colorScheme.icon"
+          ></div>
+          <ul
+            @mouseenter="open()"
+            @mouseleave="close()"
+            x-show="show"
+            x-cloak
+            x-transition:enter="transition ease-out duration-100"
+            x-transition:enter-start="transform opacity-0 scale-95"
+            x-transition:enter-end="transform opacity-100 scale-100"
+            x-transition:leave="transition ease-in duration-75"
+            x-transition:leave-start="transform opacity-100 scale-100"
+            x-transition:leave-end="transform opacity-0 scale-95"
+            class="absolute right-0 z-10 mt-2 w-40 divide-y divide-gray-50 overflow-hidden rounded bg-white shadow dark:divide-slate-600 dark:bg-slate-700"
+          >
+            <template x-for="colorScheme in colorSchemes">
+              <li
+                class="flex w-full items-center gap-2 px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-blue-600 dark:text-slate-50 dark:hover:bg-slate-600 dark:hover:text-gray-300"
+                @click="setColorScheme(colorScheme.value,true)"
+              >
+                <span :class="colorScheme.icon"></span>
+                <span x-text="colorScheme.label"></span>
+              </li>
+            </template>
+          </ul>
+        </li>
+        <!-- https://github.com/halo-sigs/plugin-search-widget -->
+        <li>
+          <a
+            href="javascript:SearchWidget.open()"
+            title="搜索"
+            class="text-gray-600 hover:text-blue-600 dark:text-slate-100"
+          >
+            <div class="i-tabler-search text-lg"></div>
+          </a>
+        </li>
+        <li
+          x-data="dropdown"
+          class="relative cursor-pointer transition-all"
+          @mouseenter="open()"
+          @mouseleave="close()"
+        >
+          <div>
+            <div class="size-5 text-gray-600 hover:text-blue-600 dark:text-slate-100">
+              <img
+                class="size-5 rounded-full"
+                src="/themes/theme-earth/assets/images/default-avatar.svg?v=1.15.3"
+                alt="Anonymous User"
+              />
+            </div>
+            <ul
+              @mouseenter="open()"
+              @mouseleave="close()"
+              x-show="show"
+              x-cloak
+              x-transition:enter="transition ease-out duration-100"
+              x-transition:enter-start="transform opacity-0 scale-95"
+              x-transition:enter-end="transform opacity-100 scale-100"
+              x-transition:leave="transition ease-in duration-75"
+              x-transition:leave-start="transform opacity-100 scale-100"
+              x-transition:leave-end="transform opacity-0 scale-95"
+              class="absolute right-0 z-10 mt-2 w-40 divide-y divide-gray-50 overflow-hidden rounded bg-white shadow dark:divide-slate-600 dark:bg-slate-700"
+            >
+              
+              
+              <li
+                class="flex w-full items-center text-left text-sm hover:bg-gray-50 dark:hover:bg-slate-600"
+              >
+                <a
+                  class="size-full truncate px-4 py-2 text-gray-600 hover:text-blue-600 dark:text-slate-50 dark:hover:text-gray-300"
+                  href="/login"
+                  onclick="this.href = '/login?redirect_uri=' + encodeURIComponent(window.location.href)"
+                >登录</a>
+              </li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div>
+    <div
+      class="fixed inset-0 z-50 bg-gray-800/40 opacity-100 backdrop-blur-sm dark:bg-black/80"
+      aria-hidden="true"
+      x-show="open"
+      x-cloak
+      x-transition:enter="ease-in-out duration-300"
+      x-transition:enter-start="opacity-0"
+      x-transition:enter-end="opacity-100"
+      x-transition:leave="ease-in-out duration-300"
+      x-transition:leave-start="opacity-100"
+      x-transition:leave-end="opacity-0"
+    ></div>
+    <div
+      class="fixed inset-x-4 top-8 z-50 origin-top scale-100 rounded-lg bg-white p-4 dark:bg-slate-900"
+      tabindex="-1"
+      x-show="open"
+      x-cloak
+      x-transition:enter="ease-out duration-200"
+      x-transition:enter-start="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
+      x-transition:enter-end="opacity-100 translate-y-0 sm:scale-100"
+      x-transition:leave="ease-in duration-100"
+      x-transition:leave-start="opacity-100 translate-y-0 sm:scale-100"
+      x-transition:leave-end="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
+      @click.outside="open = false"
+    >
+      <div class="flex flex-row-reverse items-center justify-between">
+        <button
+          class="i-tabler-x p-1 text-xl text-gray-600 dark:text-slate-300"
+          type="button"
+          tabindex="0"
+          @click="open = false"
+        ></button>
+        <h2 class="text-sm font-medium text-gray-600 dark:text-slate-300">菜单</h2>
+      </div>
+      <nav class="mt-6">
+        <ul class="-my-2 divide-y divide-gray-100 text-sm text-gray-800 dark:divide-slate-800 dark:text-slate-100">
+          <li>
+            <a
+              class="flex items-center justify-between gap-1 py-2"
+              href="/"
+            >
+              <span>首页</span>
+            </a>
+            
+          </li>
+          <li>
+            <a
+              class="flex items-center justify-between gap-1 py-2"
+              href="/archives"
+            >
+              <span>文章</span>
+            </a>
+            
+          </li>
+          <li>
+            <a
+              class="flex items-center justify-between gap-1 py-2"
+              href="/"
+            >
+              <span></span>
+            </a>
+            
+          </li>
+          <li>
+            <a
+              class="flex items-center justify-between gap-1 py-2"
+              href="/about"
+            >
+              <span>关于</span>
+            </a>
+            
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+
+    
+    
+  
+
+    
+  
+  
+  <section
+    class="mx-auto mt-6 grid max-w-7xl grid-cols-1 gap-6 px-4 md:grid-cols-[1fr_18rem] lg:px-6"
+  >
+    <div class="z-0 min-w-0">
+      <div class="rounded-xl bg-white p-4 dark:bg-slate-800">
+        <div class="flex items-center justify-between">
+          <div class="inline-flex items-center justify-start gap-2">
+            
+            <div class="flex flex-col gap-0.5">
+              <a
+                href="/authors/administrator"
+                class="text-sm font-semibold text-gray-900 hover:text-gray-600 dark:text-slate-100 dark:hover:text-slate-200"
+                title="ImNuanMou"
+              >ImNuanMou</a>
+              <div class="flex items-center gap-2 text-xs font-light text-gray-600 dark:text-slate-100">
+                <span
+                >发布于 2026-12-01</span>
+                <span class="text-gray-300 dark:text-slate-200">/</span>
+                <span>1 阅读</span>
+              </div>
+            </div>
+          </div>
+          <div class="inline-flex flex-row gap-1">
+            
+            <a
+              href="#comment"
+              class="group inline-flex cursor-pointer items-center gap-0.5 rounded-lg"
+            >
+              <div
+                class="inline-flex items-center justify-center rounded-full p-2 transition-all group-hover:bg-gray-100 dark:group-hover:bg-slate-700"
+              >
+                <div
+                  class="i-tabler-message-circle text-lg text-gray-600 group-hover:text-indigo-500 dark:text-slate-500"
+                ></div>
+              </div>
+              <span
+                class="text-sm text-gray-600 group-hover:text-indigo-500 dark:text-slate-500"
+              >0</span>
+            </a>
+            
+          </div>
+        </div>
+        <h1
+          class="my-3 text-3xl font-medium dark:text-slate-50"
+        >关于</h1>
+
+        <article
+          class="!max-w-none break-words markdown-body"
+        ><style class="pjax" data-pjax>
+pre:has(code) {
+    filter: blur(10px) !important;
+    padding: 1rem !important;
+}
+pre:has(> code[class*="language-mermaid"]),
+pre:has(> code[class*="lang-mermaid"]) {
+    filter: none !important;
+}
+</style><h2><strong>关于页面</strong></h2><p>这是一个自定义页面，你可以在后台的 <code>页面</code> -&gt; <code>自定义页面</code> 找到它，你可以用于新建关于页面、联系我们页面等等。</p><blockquote><p>这是一篇自动生成的页面，你可以在后台删除它。</p></blockquote></article>
+        <hr class="my-10 dark:border-slate-700" />
+        <div id="comment">
+          <h2 class="mb-2 text-base font-medium text-gray-900 dark:text-slate-50">评论</h2>
+          <div id="comment-content-halo-run-SinglePage-373a5f79-f44f-441a-9df1-85a4f553ece8"></div>
+<script type="module" data-pjax>
+  import { init } from "/plugins/PluginCommentWidget/assets/static/comment-widget.js?version=3.3.2";
+  init(
+    "#comment-content-halo-run-SinglePage-373a5f79-f44f-441a-9df1-85a4f553ece8",
+    {
+      group: "content.halo.run",
+      kind: "SinglePage",
+      name: "373a5f79-f44f-441a-9df1-85a4f553ece8",
+    }
+  );
+</script>
+
+        </div>
+      </div>
+    </div>
+    <aside class="z-0 hidden w-72 flex-col gap-6 md:flex">
+  
+    
+    
+      
+        <div
+  class="w-full overflow-hidden rounded-xl bg-white p-3 shadow transition-all duration-500 hover:shadow-md dark:bg-slate-800"
+>
+  <h2 class="inline-flex items-center gap-2 text-base dark:text-slate-50">
+    <span class="i-tabler-stairs-up text-lg text-red-600 dark:text-red-700"></span>
+    热门文章
+  </h2>
+  <div>
+    <ul
+      role="list"
+      class="divide-y divide-gray-100 dark:divide-slate-700"
+    >
+      <li class="py-3">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col gap-1">
+            <h3 class="line-clamp-2 text-sm font-medium hover:text-gray-500 hover:underline dark:text-slate-100">
+              <a href="/archives/newhandsimulate-solution" title="NewHandSimulate 模拟题题解">NewHandSimulate 模拟题题解</a>
+            </h3>
+            <p
+              class="text-xs tabular-nums text-gray-500 dark:text-slate-400"
+            >2026-12-01</p>
+          </div>
+          <div class="inline-flex items-center gap-1 text-xs text-gray-600 dark:text-slate-500">
+            <span class="i-tabler-eye"></span>
+            <span class="tabular-nums">4</span>
+          </div>
+        </div>
+      </li>
+      <li class="py-3">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col gap-1">
+            <h3 class="line-clamp-2 text-sm font-medium hover:text-gray-500 hover:underline dark:text-slate-100">
+              <a href="/archives/simulation-contest-overview" title="模拟竞赛与题解集">模拟竞赛与题解集</a>
+            </h3>
+            <p
+              class="text-xs tabular-nums text-gray-500 dark:text-slate-400"
+            >2026-12-01</p>
+          </div>
+          <div class="inline-flex items-center gap-1 text-xs text-gray-600 dark:text-slate-500">
+            <span class="i-tabler-eye"></span>
+            <span class="tabular-nums">4</span>
+          </div>
+        </div>
+      </li>
+      <li class="py-3">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col gap-1">
+            <h3 class="line-clamp-2 text-sm font-medium hover:text-gray-500 hover:underline dark:text-slate-100">
+              <a href="/archives/pointer-struct-linkedlist-class" title="指针、结构体、链表与类">指针、结构体、链表与类</a>
+            </h3>
+            <p
+              class="text-xs tabular-nums text-gray-500 dark:text-slate-400"
+            >2026-12-01</p>
+          </div>
+          <div class="inline-flex items-center gap-1 text-xs text-gray-600 dark:text-slate-500">
+            <span class="i-tabler-eye"></span>
+            <span class="tabular-nums">4</span>
+          </div>
+        </div>
+      </li>
+      <li class="py-3">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col gap-1">
+            <h3 class="line-clamp-2 text-sm font-medium hover:text-gray-500 hover:underline dark:text-slate-100">
+              <a href="/archives/wuhan2024-solution" title="WuHan2024 模拟题题解">WuHan2024 模拟题题解</a>
+            </h3>
+            <p
+              class="text-xs tabular-nums text-gray-500 dark:text-slate-400"
+            >2026-12-01</p>
+          </div>
+          <div class="inline-flex items-center gap-1 text-xs text-gray-600 dark:text-slate-500">
+            <span class="i-tabler-eye"></span>
+            <span class="tabular-nums">3</span>
+          </div>
+        </div>
+      </li>
+      <li class="py-3">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col gap-1">
+            <h3 class="line-clamp-2 text-sm font-medium hover:text-gray-500 hover:underline dark:text-slate-100">
+              <a href="/archives/codeforces-round-1138" title="CodeForces Round 1138 题解">CodeForces Round 1138 题解</a>
+            </h3>
+            <p
+              class="text-xs tabular-nums text-gray-500 dark:text-slate-400"
+            >2026-12-01</p>
+          </div>
+          <div class="inline-flex items-center gap-1 text-xs text-gray-600 dark:text-slate-500">
+            <span class="i-tabler-eye"></span>
+            <span class="tabular-nums">3</span>
+          </div>
+        </div>
+      </li>
+      <li class="py-3">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col gap-1">
+            <h3 class="line-clamp-2 text-sm font-medium hover:text-gray-500 hover:underline dark:text-slate-100">
+              <a href="/archives/pitfalls-and-cases" title="易错点清单与综合案例">易错点清单与综合案例</a>
+            </h3>
+            <p
+              class="text-xs tabular-nums text-gray-500 dark:text-slate-400"
+            >2026-12-01</p>
+          </div>
+          <div class="inline-flex items-center gap-1 text-xs text-gray-600 dark:text-slate-500">
+            <span class="i-tabler-eye"></span>
+            <span class="tabular-nums">3</span>
+          </div>
+        </div>
+      </li>
+      <li class="py-3">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col gap-1">
+            <h3 class="line-clamp-2 text-sm font-medium hover:text-gray-500 hover:underline dark:text-slate-100">
+              <a href="/archives/greedy-binary-bignum" title="贪心、二分答案与高精度">贪心、二分答案与高精度</a>
+            </h3>
+            <p
+              class="text-xs tabular-nums text-gray-500 dark:text-slate-400"
+            >2026-12-01</p>
+          </div>
+          <div class="inline-flex items-center gap-1 text-xs text-gray-600 dark:text-slate-500">
+            <span class="i-tabler-eye"></span>
+            <span class="tabular-nums">3</span>
+          </div>
+        </div>
+      </li>
+      <li class="py-3">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col gap-1">
+            <h3 class="line-clamp-2 text-sm font-medium hover:text-gray-500 hover:underline dark:text-slate-100">
+              <a href="/archives/array-prefix-sum-diff" title="数组、矩阵、前缀和与差分">数组、矩阵、前缀和与差分</a>
+            </h3>
+            <p
+              class="text-xs tabular-nums text-gray-500 dark:text-slate-400"
+            >2026-12-01</p>
+          </div>
+          <div class="inline-flex items-center gap-1 text-xs text-gray-600 dark:text-slate-500">
+            <span class="i-tabler-eye"></span>
+            <span class="tabular-nums">3</span>
+          </div>
+        </div>
+      </li>
+      <li class="py-3">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col gap-1">
+            <h3 class="line-clamp-2 text-sm font-medium hover:text-gray-500 hover:underline dark:text-slate-100">
+              <a href="/archives/sorting-searching" title="排序与查找">排序与查找</a>
+            </h3>
+            <p
+              class="text-xs tabular-nums text-gray-500 dark:text-slate-400"
+            >2026-12-01</p>
+          </div>
+          <div class="inline-flex items-center gap-1 text-xs text-gray-600 dark:text-slate-500">
+            <span class="i-tabler-eye"></span>
+            <span class="tabular-nums">3</span>
+          </div>
+        </div>
+      </li>
+      <li class="py-3">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col gap-1">
+            <h3 class="line-clamp-2 text-sm font-medium hover:text-gray-500 hover:underline dark:text-slate-100">
+              <a href="/archives/advanced-algorithm-references" title="进阶算法参考资料">进阶算法参考资料</a>
+            </h3>
+            <p
+              class="text-xs tabular-nums text-gray-500 dark:text-slate-400"
+            >2026-12-01</p>
+          </div>
+          <div class="inline-flex items-center gap-1 text-xs text-gray-600 dark:text-slate-500">
+            <span class="i-tabler-eye"></span>
+            <span class="tabular-nums">2</span>
+          </div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</div>
+
+      
+    
+      
+        <div
+  class="w-full overflow-hidden rounded-xl bg-white p-3 shadow transition-all duration-500 hover:shadow-md dark:bg-slate-800"
+>
+  <h2 class="inline-flex items-center gap-2 text-base dark:text-slate-50">
+    <span class="i-tabler-category text-lg"></span>
+    分类目录
+  </h2>
+  <div class="mt-2">
+    <ul class="space-y-1">
+      <li>
+    <a
+      href="/categories/algo-notes"
+      title="Code"
+      class="group flex items-center justify-between rounded px-2 py-1 transition-all hover:bg-gray-100 dark:hover:bg-slate-700"
+    >
+      <span class="text-sm opacity-80 dark:text-slate-50">Code</span>
+      <span
+        class="rounded bg-gray-100 px-1 py-0.5 text-xs tabular-nums opacity-70 group-hover:bg-white dark:bg-slate-600 dark:text-slate-50 dark:group-hover:bg-slate-500"
+      >16</span>
+    </a>
+    
+      <ul class="my-3 ml-3 space-y-1 border-l pl-2 dark:border-slate-700">
+  <li>
+    <a
+      href="/categories/note"
+      title="Note"
+      class="group flex items-center justify-between rounded px-2 py-1 transition-all hover:bg-gray-100 dark:hover:bg-slate-700"
+    >
+      <span class="text-sm opacity-80 dark:text-slate-50">Note</span>
+      <span
+        class="rounded bg-gray-100 px-1 py-0.5 text-xs tabular-nums opacity-70 group-hover:bg-white dark:bg-slate-600 dark:text-slate-50 dark:group-hover:bg-slate-500"
+      >12</span>
+    </a>
+    
+  </li>
+  <li>
+    <a
+      href="/categories/problem-solution"
+      title="Problem Solution"
+      class="group flex items-center justify-between rounded px-2 py-1 transition-all hover:bg-gray-100 dark:hover:bg-slate-700"
+    >
+      <span class="text-sm opacity-80 dark:text-slate-50">Problem Solution</span>
+      <span
+        class="rounded bg-gray-100 px-1 py-0.5 text-xs tabular-nums opacity-70 group-hover:bg-white dark:bg-slate-600 dark:text-slate-50 dark:group-hover:bg-slate-500"
+      >4</span>
+    </a>
+    
+  </li>
+</ul>
+    
+  </li>
+    </ul>
+  </div>
+</div>
+
+      
+    
+      
+        <div
+  class="w-full overflow-hidden rounded-xl bg-white p-3 shadow transition-all duration-500 hover:shadow-md dark:bg-slate-800"
+>
+  <div class="flex items-center justify-between">
+    <h2 class="inline-flex items-center gap-2 text-base dark:text-slate-50">
+      <span class="i-tabler-tags text-lg"></span>
+      标签
+    </h2>
+    <a
+      class="group inline-flex items-center gap-2 text-sm text-gray-600 transition-all hover:text-gray-900 dark:text-slate-400 dark:hover:text-slate-300"
+      href="/tags"
+    >
+      <span>更多</span>
+      <span class="i-tabler-chevron-right -translate-x-1 text-lg transition-all group-hover:translate-x-0"></span>
+    </a>
+  </div>
+  <div class="mt-2 flex flex-wrap gap-2">
+    <a
+      href="/tags/halo"
+      title="Halo"
+      class="inline-flex items-center gap-x-1.5 rounded-full border border-gray-200 bg-white px-2.5 py-1 text-xs font-medium text-gray-800 shadow-sm hover:border-indigo-400 dark:border-slate-800 dark:bg-slate-700 dark:text-slate-200 dark:hover:border-indigo-200"
+    >
+      #Halo
+      <sup>0</sup>
+    </a><a
+      href="/tags/solutions"
+      title="题解"
+      class="inline-flex items-center gap-x-1.5 rounded-full border border-gray-200 bg-white px-2.5 py-1 text-xs font-medium text-gray-800 shadow-sm hover:border-indigo-400 dark:border-slate-800 dark:bg-slate-700 dark:text-slate-200 dark:hover:border-indigo-200"
+    >
+      #题解
+      <sup>4</sup>
+    </a>
+  </div>
+</div>
+
+      
+    
+  
+</aside>
+  </section>
+
+
+    <footer class="mt-10 bg-white py-8 dark:bg-slate-800">
+  <div class="mx-auto max-w-7xl px-4 sm:flex sm:items-center sm:justify-between lg:px-6">
+    <a href="/" class="mb-4 flex items-center justify-center sm:mb-0 sm:justify-start">
+      
+      <span
+        class="self-center whitespace-nowrap text-2xl font-semibold dark:text-slate-50"
+      >ImNuanMou&#39;s Blog</span>
+    </a>
+    
+
+    
+  
+
+
+  </div>
+  <hr class="my-6 border-gray-100 dark:border-slate-700 sm:mx-auto lg:my-8" />
+  <div class="space-y-1">
+    
+    
+    <span class="mx-auto block max-w-7xl px-4 text-center text-sm text-gray-500 dark:text-slate-300 lg:px-6">
+      ©
+      2026
+      <a href="/" class="hover:underline">ImNuanMou&#39;s Blog</a>. All Rights Reserved. Powered by
+      <a href="https://halo.run" class="hover:underline" target="_blank">Halo</a>.
+    </span>
+    <span class="mx-auto block max-w-7xl px-4 text-center text-sm text-gray-500 dark:text-slate-300 lg:px-6">
+      
+    </span>
+  </div>
+</footer>
+
+
+
+
+    <button
+      type="button"
+      id="btn-scroll-to-top"
+      aria-label="回到顶部"
+      class="fixed bottom-5 right-5 flex items-center justify-center rounded-full bg-white p-3 opacity-0 shadow transition-all duration-300 hover:opacity-70 hover:shadow-lg dark:bg-slate-600 lg:bottom-10 lg:right-10"
+    >
+      <span class="i-tabler-chevron-up text-2xl text-gray-600 dark:text-slate-200"></span>
+    </button>
+  </body>
+</html>
+
