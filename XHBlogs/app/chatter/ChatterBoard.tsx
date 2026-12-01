@@ -151,6 +151,11 @@ export default function ChatterBoard({ chatters }: { chatters: Chatter[] }) {
             </motion.div>
           ))}
         </AnimatePresence>
+        {filteredChatters.length === 0 && (
+          <div className="text-center py-24 text-slate-500 dark:text-slate-400 font-medium">
+            还没有杂谈，写下第一篇吧。
+          </div>
+        )}
       </motion.div>
     </div>
   );

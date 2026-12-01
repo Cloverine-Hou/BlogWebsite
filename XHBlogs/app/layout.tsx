@@ -50,6 +50,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             `
           }}
         />
+        {/* 首屏背景图尽早开始下载，避免刷新后背景短暂空缺 */}
+        {siteConfig.bgImages?.[0] && (
+          <link rel="preload" as="image" href={siteConfig.bgImages[0]} fetchPriority="high" />
+        )}
         <script
           suppressHydrationWarning
           dangerouslySetInnerHTML={{

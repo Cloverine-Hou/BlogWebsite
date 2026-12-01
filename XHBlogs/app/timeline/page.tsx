@@ -12,7 +12,8 @@ export const metadata = {
   title: "归档与探索 | " + siteConfig.title,
 };
 
-export default function Timeline() {
+export default async function Timeline({ searchParams }: { searchParams: Promise<{ tag?: string }> }) {
+  const { tag } = await searchParams;
   const postsDirectory = path.join(process.cwd(), 'posts');
   let posts: any[] = [];
   let tagCounts: Record<string, number> = {};
@@ -63,7 +64,7 @@ export default function Timeline() {
       <div className="min-h-screen relative pb-32">
         <Navbar />
         <PageTransition>
-          <TimelineClient posts={posts} tags={tagsArray} />
+          <TimelineClient posts={posts} tags={tagsArray} initialTag={tag || 'All'} />
         </PageTransition>
       </div>
     </ToastProvider>

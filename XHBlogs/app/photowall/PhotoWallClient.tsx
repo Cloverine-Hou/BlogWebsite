@@ -135,6 +135,12 @@ export default function PhotoWallClient() {
                   ))}
                 </div>
 
+                {!activeQuery && albums.length === 0 && (
+                  <div className="text-center py-24 text-slate-500 dark:text-slate-400 font-medium">
+                    照片墙还是空的，等你放第一张照片进来。
+                  </div>
+                )}
+
                 {activeQuery && matchedAlbums.length === 0 && matchedPhotos.length === 0 && (
                   <div className="text-center py-20 text-slate-500 font-medium">
                     在泰拉大陆的任何角落都没找到相关的记忆...

@@ -1,1 +1,6 @@
 migration/
+_source-images/
+node_modules/
+.next/
+out/
+*.log

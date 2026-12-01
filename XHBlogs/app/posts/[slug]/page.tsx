@@ -3,6 +3,7 @@ import path from 'path';
 import matter from 'gray-matter';
 import { renderMarkdown } from '../../../lib/renderMarkdown.mjs';
 import Link from 'next/link';
+import { notFound } from 'next/navigation';
 
 
 // 引入高亮主题
@@ -59,6 +60,8 @@ function extractToc(content: string) {
 
 async function getPostData(slug: string) {
   const fullPath = path.join(process.cwd(), 'posts', `${slug}.md`);
+  // 文章不存在时返回 404，而不是让 readFileSync 抛错导致 500
+  if (!fs.existsSync(fullPath)) notFound();
   const fileContents = fs.readFileSync(fullPath, 'utf8');
   let { data, content } = matter(fileContents);
 
@@ -148,9 +151,9 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
                   </div>
 
                   {postData.tags.map((tag: string) => (
-                    <div key={tag} className="flex items-center gap-1 text-pink-600 dark:text-pink-400 font-bold bg-white/30 dark:bg-slate-900/50 px-2.5 md:px-3 py-1.5 md:py-2 rounded-full text-xs md:text-sm transition-colors duration-700 shadow-sm border border-white/20 dark:border-white/5">
+                    <Link key={tag} href={`/timeline?tag=${encodeURIComponent(tag)}`} title={`查看「${tag}」分类下的全部文章`} className="flex items-center gap-1 text-pink-600 dark:text-pink-400 font-bold bg-white/30 dark:bg-slate-900/50 px-2.5 md:px-3 py-1.5 md:py-2 rounded-full text-xs md:text-sm transition-all duration-300 shadow-sm border border-white/20 dark:border-white/5 hover:bg-pink-500/15 dark:hover:bg-pink-500/20 hover:scale-105">
                       <span className="text-[10px] md:text-xs opacity-70">#</span> {tag}
-                    </div>
+                    </Link>
                   ))}
                 </div>
               </header>
